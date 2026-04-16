@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: post-it
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: SPRING_DATASOURCE_URL
+        fromDatabase:
+          name: post-it-db
+          property: connectionString
+      - key: SPRING_DATASOURCE_USERNAME
+        fromDatabase:
+          name: post-it-db
+          property: user
+      - key: SPRING_DATASOURCE_PASSWORD
+        fromDatabase:
+          name: post-it-db
+          property: password
+
+databases:
+  - name: post-it-db
+    databaseName: postit
+    user: postit
+    plan: free

@@ -1,0 +1,9 @@
+# Maven wrapper files to ignore for Docker builds
+target/
+.git/
+.gitignore
+*.md
+node_modules/
+.env*
+*.log
+frontend/generated/

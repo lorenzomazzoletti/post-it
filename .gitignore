@@ -1,0 +1,36 @@
+# Maven
+target/
+*.class
+*.jar
+.mvn/wrapper/maven-wrapper.jar
+
+# Environment / secrets
+.env
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# Vaadin
+node_modules/
+package-lock.json
+webpack.config.js
+webpack.generated.js
+pnpm-lock.yaml
+.pnpm-store/
+frontend/generated/
+
+# Logs
+*.log
+logs/
