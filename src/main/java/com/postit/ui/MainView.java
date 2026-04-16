@@ -30,7 +30,6 @@ import java.util.concurrent.TimeUnit;
 
 @Route("")
 @AnonymousAllowed
-@com.vaadin.flow.component.page.Push
 public class MainView extends VerticalLayout {
 
     private static final DateTimeFormatter CLOCK_FORMATTER =
